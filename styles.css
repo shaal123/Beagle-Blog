@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    /* background: #ffffff; */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page container (matching the Figma border box) */
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    /* background: white; */
+}
+
+/* Top Section */
+.top-section { 
+    border: 2px solid black;
+
+}
+.top-section h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.top-section p {
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    color: black;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+/* Image Section */
+.image-section h2,
+.trivia-section h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 30px;
+    text-decoration: underline;
+}
+
+.image-section img {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin-top: 10px;
+}
+
+.more-images {
+    display: block;
+    margin-top: 6px;
+    font-size: 14px;
+    text-decoration: underline;
+    color: black;
+}
+
+/* Trivia Section */
+.trivia-section ol {
+    margin-left: 20px;
+    line-height: 1.6;
+
+}
